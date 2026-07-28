@@ -5,9 +5,10 @@ I'm a **full-stack Web Developer**, and an open-source contributor. Interested i
 
 ----
 
-### Achievements
+### Achievements I'm Proud Of
 
 - Built an audience of 2,000+ users, documenting my programming and web development projects
+- Solo Developer at [Chop SUI Panda Game](https://github.com/AtulYadav25/chopsuipanda). Mobile-First Arcade Game built on the SUI Blockchain, Includes 2 games TREE CHOP & BAMBOO SHOOT. Players battle with friends and compete on leaderboard. Purchase In-Game Tokens by $SUI. Engineered the Game mechanics with Phaser JS, Javascript Canvas, Real-Time Game, developed and deployed Smart Contract on SUI Blockchain for Game. 
 - 3rd Place - [Modelence Hackathon 2026](https://modelence.com/hackathon)
 - Coming Up More...
 
