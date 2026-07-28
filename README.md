@@ -7,7 +7,8 @@ I'm a **full-stack Web Developer**, and an open-source contributor. Interested i
 
 ### Achievements
 
-- 3rd Place - Modelence Hackathon 2026
+- Built an audience of 2,000+ users, documenting my programming and web development projects
+- 3rd Place - [Modelence Hackathon 2026](https://modelence.com/hackathon)
 - Coming Up More...
 
 ---
